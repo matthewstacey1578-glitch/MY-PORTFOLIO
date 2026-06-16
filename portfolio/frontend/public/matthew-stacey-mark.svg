@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" role="img" aria-labelledby="title">
+  <title id="title">Matthew Stacey brand mark</title>
+  <circle cx="80" cy="80" r="76" fill="#061329" stroke="#2499B2" stroke-width="3"/>
+  <path d="M80 20c17 0 32 4 45 12l-7 12c-11-6-24-9-38-9s-27 3-38 9l-7-12c13-8 28-12 45-12Z" fill="#1EA77B"/>
+  <path d="M38 50c26-11 58-11 84 0 5 2 7 8 5 13-2 5-8 7-13 5-21-9-47-9-68 0-5 2-11 0-13-5-2-5 0-11 5-13Z" fill="#F58A1F"/>
+  <path d="M28 79c33-11 71-11 104 0 5 2 8 7 6 13-2 5-7 8-13 6-29-10-61-10-90 0-6 2-11-1-13-6-2-6 1-11 6-13Z" fill="#3FB7CC"/>
+  <path d="M37 110c27-9 59-9 86 0 5 2 8 7 6 12-2 5-7 8-12 6-23-8-51-8-74 0-5 2-10-1-12-6-2-5 1-10 6-12Z" fill="#F58A1F"/>
+  <circle cx="80" cy="80" r="11" fill="#F8FAFC"/>
+  <path d="M80 69V48M80 91v21M69 80H48M91 80h21" stroke="#F8FAFC" stroke-width="5" stroke-linecap="round"/>
+</svg>
